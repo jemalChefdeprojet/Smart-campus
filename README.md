@@ -10,6 +10,8 @@ Le système est composé d'une application mobile, d'un serveur backend, d'une i
 
 
 
+
+
 🎯 Objectifs:
 
 Développer une application mobile destinée aux utilisateurs du campus.
@@ -35,6 +37,8 @@ Mettre en place un système d’alertes.
 
 
 
+
+
 👥 Présentation de l'équipe
 
 Membres:
@@ -50,6 +54,10 @@ Fatouma — Responsable qualité
 Encadrant:
 
 Dr. Moubarek Barre Hassan
+
+
+
+
 
 
 
@@ -106,6 +114,12 @@ Visual Studio Code
 Docker
 
 
+
+
+
+
+
+
 🚀 Fonctionnalités(coté client et administrateur)
 
 Étudiant:
@@ -148,6 +162,12 @@ Consultation des informations en temps réel.
 
 
 
+
+
+
+
+
+
 🗂️ Structure du projet:
 
 
@@ -181,6 +201,11 @@ Validation des principales fonctionnalités de l'application.
 
 Ce projet est réalisé dans un cadre strictement pédagogique à l'Université de Djibouti dans le cadre de la Licence 3 Informatique.
 Toute utilisation à des fins commerciales nécessite l'autorisation des auteurs.
+
+
+
+
+
 
 
 
