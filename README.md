@@ -10,8 +10,11 @@ Le système est composé d'une application mobile, d'un serveur backend, d'une i
 
 🎯 Objectifs
 Développer une application mobile destinée aux utilisateurs du campus.
+
 Développer un tableau de bord destiné aux administrateurs.
+
 Mettre en place des dispositifs IoT permettant de collecter des données.
+
 Centraliser les données dans une infrastructure Cloud.
 Développer une API permettant la communication entre les différents composants.
 Faciliter le suivi de l’occupation des salles.
